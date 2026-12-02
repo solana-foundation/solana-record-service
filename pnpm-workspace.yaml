@@ -3,3 +3,6 @@ packages:
 
 allowBuilds:
   esbuild: false
+
+overrides:
+  ws@>=8.0.0 <8.23.0: ^8.23.0
