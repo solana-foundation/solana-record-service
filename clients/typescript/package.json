@@ -33,7 +33,7 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@solana/kit": "^8.3.0",
+    "@solana/kit": "^8.6.0",
     "@types/node": "^20.19.43",
     "tsup": "^9.0.0",
     "typescript": "^5.9.3"
