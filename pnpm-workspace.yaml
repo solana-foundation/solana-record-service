@@ -5,4 +5,5 @@ allowBuilds:
   esbuild: false
 
 overrides:
+  pnpm@>=12.0.0 <12.10.0: ^12.10.0
   ws@>=8.0.0 <8.23.0: ^8.23.0
